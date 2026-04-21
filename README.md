@@ -1,4 +1,4 @@
-# agentic-day1
+# agentic-day2-routing
 
 ```
 pip install -r requirements.txt
